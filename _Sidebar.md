@@ -5,3 +5,4 @@
 ## Работы с GitHub
 - [Работа с Commits](https://github.com/olympns/convention/wiki/Commits)
 - [Работа с Pull Request](https://github.com/olympns/convention/wiki/Pull-Request)
+- [Работа с Issues](https://github.com/olympns/convention/wiki/Issues)
