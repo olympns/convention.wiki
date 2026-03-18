@@ -28,7 +28,7 @@
 DSM позволяет команде понимать текущий контекст работы без синхронных встреч.
 
 Пример:  
-https://github.com/olympns/dsm/issues/71
+https://github.com/olympns/dsm/issues/95
 
 ---
 
